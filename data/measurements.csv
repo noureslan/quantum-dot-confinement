@@ -1,0 +1,10 @@
+diameter_nm,diameter_error_nm,tem_diameter_nm,tem_error_nm,energy_eV,structure,source
+3.4,0.2,3.1,0.5,2.27,wurtzite,Tiwari 2026
+3.8,0.4,3.5,0.7,2.22,wurtzite,Tiwari 2026
+5.0,0.3,4.2,0.7,2.09,wurtzite,Tiwari 2026
+5.1,0.4,4.5,0.6,2.04,wurtzite,Tiwari 2026
+2.7,0.2,,,2.41,zincblende,Tiwari 2026
+3.4,0.3,3.1,0.7,2.26,zincblende,Tiwari 2026
+3.6,0.5,3.3,0.6,2.24,zincblende,Tiwari 2026
+3.8,0.6,3.5,0.8,2.21,zincblende,Tiwari 2026
+4.3,0.5,4.1,0.5,2.10,zincblende,Tiwari 2026
