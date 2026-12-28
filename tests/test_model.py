@@ -24,14 +24,14 @@ def mean_errors(settings, full=False):
 
 @pytest.mark.parametrize("model, energy", [("simple", 3.518), ("wall", 2.456),
                                            ("mass", 2.937), ("both", 2.422)])
-def test_smallest_dot_against_the_gpt_review(model, energy):
+def test_smallest_dot_against_the_second_review(model, energy):
     assert predict(2.7, model, REVIEW, False).total == pytest.approx(energy, abs=6e-4)
 
 
 @pytest.mark.parametrize("model, average, signed", [
     ("simple", 0.4472, 0.4472), ("wall", 0.0653, -0.0551),
     ("mass", 0.2126, 0.2126), ("both", 0.0781, -0.0755)])
-def test_nine_dots_against_the_gpt_review(model, average, signed):
+def test_nine_dots_against_the_second_review(model, average, signed):
     assert mean_errors(REVIEW)[model] == pytest.approx((average, signed), abs=2e-4)
 
 
@@ -73,7 +73,7 @@ def test_full_electrostatics_changes_only_two_terms():
 
 
 def test_full_electrostatics_size():
-    # Opus and we found 0.05 to 0.10 eV for the leaking electron at 9.6
+    # Two calculations found 0.05 to 0.10 eV for the leaking electron at 9.6
     dots = load_measurements()["diameter_nm"]
     shift = [predict(d, "wall", REVIEW, True).total - predict(d, "wall", REVIEW, False).total
              for d in dots]

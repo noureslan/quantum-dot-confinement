@@ -1,4 +1,4 @@
-"""Outside check 2: the main tables from a separate Claude with its own code.
+"""Outside check 2: the main tables from a separate implementation.
 
 It saw only data/checks/outside_check_2_cases.md and the dots. Pass line: 0.001 eV.
 """

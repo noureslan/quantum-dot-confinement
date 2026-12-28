@@ -2,7 +2,7 @@
 
     python tests/errors/plant.py tests/errors/known.csv
 
-The project itself is never changed. Opus 8, a wrong sizing-curve coefficient,
+The project itself is never changed. Review A 8, a wrong sizing-curve coefficient,
 is not in known.csv because this version has no sizing curves.
 """
 

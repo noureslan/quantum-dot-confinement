@@ -1,4 +1,4 @@
-"""Outside check 1: 25 numbers from a separate Claude with its own code.
+"""Outside check 1: 25 numbers from a separate implementation.
 
 It saw only data/checks/outside_check_1_cases.md. Pass line from the plan: 0.0001 eV.
 """

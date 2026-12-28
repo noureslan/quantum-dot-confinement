@@ -103,10 +103,10 @@ Wurtzite and zincblende are listed separately in `results/q2_q3_summary.csv`, as
 
 ## Outside check 2
 
-A separate Claude with its own code repeated the main tables from `data/checks/outside_check_2_cases.md`. It did not see our code or results. All counts are identical. Average errors differ by at most 0.00005 eV, which is the rounding of our saved tables. The pass line was 0.001 eV. `tests/test_outside_check_2.py` compares them.
+A separate implementation repeated the main tables from `data/checks/outside_check_2_cases.md`. It was written without seeing this code or its results. All counts are identical. Average errors differ by at most 0.00005 eV, which is the rounding of our saved tables. The pass line was 0.001 eV. `tests/test_outside_check_2.py` compares them.
 
 ## Limits
 
 - The nine dots are exploratory. Their results were known before the rules were written.
 - The trend uses the bulk gap of 1.74 eV for both crystal types.
-- The wall height and the outside mass are model choices from papers. Nobody measured them for these dots.
+- The wall height and the outside mass are model choices from papers. I found no measurement of them for these dots.

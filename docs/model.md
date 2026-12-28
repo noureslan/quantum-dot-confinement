@@ -4,10 +4,10 @@ This page defines what the code calculates. Every line has a label.
 
 | Label | Meaning |
 | --- | --- |
-| R | Read by us in the original source |
+| R | Read in the original source |
 | S | Second-hand: another source quotes it, or it was only read automatically |
-| C | Computed or derived by us |
-| I | Our assumption |
+| C | Computed or derived here |
+| I | Assumption |
 
 Units: energies in eV, lengths in nm, masses in free-electron masses. `R` is the radius, half the diameter. `K` is ħ²/2m₀ and `C` is e²/4πε₀, both from the CODATA values in SciPy.
 

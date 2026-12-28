@@ -28,7 +28,7 @@ The figure was read by `tests/digitize_norris_fig6.py` from the image stored in 
 
 ## Outside check
 
-A separate Claude got only a list of 25 cases, `data/checks/outside_check_1_cases.md`. It derived the wall rule itself, wrote its own code and never saw ours. The largest difference in energy is 0.000004 eV, and the pass line was 0.0001 eV. We agree on the three cases without a bound state. Its derivation is in [wall_rule_outside_derivation.md](wall_rule_outside_derivation.md).
+A separate implementation started only from a list of 25 cases, `data/checks/outside_check_1_cases.md`, with its own derivation of the wall rule and without seeing this code. The largest difference in energy is 0.000004 eV, and the pass line was 0.0001 eV. Both agree on the three cases without a bound state. Its derivation is in [wall_rule_outside_derivation.md](wall_rule_outside_derivation.md).
 
 ## What this does not show
 

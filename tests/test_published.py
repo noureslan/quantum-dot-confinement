@@ -64,7 +64,7 @@ def test_brus_table_2(masses, permittivity, printed):
 def test_kane_mass_starts_at_the_band_edge_and_grows():
     law = kane_mass(0.11, 1.839, 0.42, 17.5)
     assert law(0.0) == pytest.approx(0.11)
-    assert law(1.5) == pytest.approx(0.19192, abs=1e-5)  # value of the GPT review
+    assert law(1.5) == pytest.approx(0.19192, abs=1e-5)  # value of the second review
     assert law(1.5) > law(0.5) > law(0.0)
 
 
