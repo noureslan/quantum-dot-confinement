@@ -1,0 +1,7 @@
+id,origin,file,old,new,what
+1,Milestone 2,qdot/hole.py,light = np.sqrt(ratio) * phi,light = ratio * phi,Light wave number without the square root
+2,Milestone 2,qdot/hole.py,"            + spherical_jn(2, phi)","            - spherical_jn(2, phi)",Wrong sign in the wall condition
+3,Milestone 2,qdot/hole.py,"1 / (gamma1 - 2 * gamma), 1 / (gamma1 + 2 * gamma)","1 / (gamma1 - gamma), 1 / (gamma1 + gamma)",Factor 2 missing in the bulk masses
+4,Milestone 2,qdot/hole.py,"(np.pi / ground_state_phi(gamma1, gamma)) ** 2","(np.pi / ground_state_phi(gamma1, gamma))",Mass ratio not squared
+5,Milestone 2,qdot/hole.py,"two = spherical_jn(2, phi * r) - mix","two = spherical_jn(2, phi * r) + mix",Wrong sign in the shape of the wave
+6,Milestone 2,data/constants.csv,"gamma1,2.04","gamma1,2.40",Digits of a constant swapped

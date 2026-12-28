@@ -1,0 +1,37 @@
+conclusion,case,number,verdict
+1 walls remove more in all sets,reference,3.0000,survives
+2 simple is always too high,reference,0.3863,survives
+3 no single repair is clearly best,reference,0.0008,fails
+4 both is clearly best in most,reference,0.5558,survives
+5 wall closer than mass in most,reference,0.7841,survives
+6 no model passes the trend,reference,0.0000,survives
+1 walls remove more in all sets,fuller mass rule,3.0000,survives
+2 simple is always too high,fuller mass rule,0.3863,survives
+3 no single repair is clearly best,fuller mass rule,0.0045,fails
+4 both is clearly best in most,fuller mass rule,0.5749,survives
+5 wall closer than mass in most,fuller mass rule,0.6931,survives
+6 no model passes the trend,fuller mass rule,0.0000,survives
+1 walls remove more in all sets,"soft hole wall, models with a finite wall",3.0000,survives
+2 simple is always too high,"soft hole wall, models with a finite wall",0.3863,survives
+3 no single repair is clearly best,"soft hole wall, models with a finite wall",0.0085,fails
+4 both is clearly best in most,"soft hole wall, models with a finite wall",0.5126,survives
+5 wall closer than mass in most,"soft hole wall, models with a finite wall",0.7916,survives
+6 no model passes the trend,"soft hole wall, models with a finite wall",0.0018,fails
+1 walls remove more in all sets,"soft hole wall, every model",3.0000,survives
+2 simple is always too high,"soft hole wall, every model",0.3492,survives
+3 no single repair is clearly best,"soft hole wall, every model",0.0271,fails
+4 both is clearly best in most,"soft hole wall, every model",0.5126,survives
+5 wall closer than mass in most,"soft hole wall, every model",0.7210,survives
+6 no model passes the trend,"soft hole wall, every model",0.0018,fails
+1 walls remove more in all sets,zincblende gap 1.66 eV,3.0000,survives
+2 simple is always too high,zincblende gap 1.66 eV,0.3419,survives
+3 no single repair is clearly best,zincblende gap 1.66 eV,0.0260,fails
+4 both is clearly best in most,zincblende gap 1.66 eV,0.4062,fails
+5 wall closer than mass in most,zincblende gap 1.66 eV,0.7037,survives
+6 no model passes the trend,zincblende gap 1.66 eV,0.0000,survives
+1 walls remove more in all sets,"fuller rule, soft hole and 1.66 eV",3.0000,survives
+2 simple is always too high,"fuller rule, soft hole and 1.66 eV",0.3419,survives
+3 no single repair is clearly best,"fuller rule, soft hole and 1.66 eV",0.1105,fails
+4 both is clearly best in most,"fuller rule, soft hole and 1.66 eV",0.3453,fails
+5 wall closer than mass in most,"fuller rule, soft hole and 1.66 eV",0.5092,survives
+6 no model passes the trend,"fuller rule, soft hole and 1.66 eV",0.1131,fails

@@ -1,0 +1,6 @@
+structure,energy_eV,units,units_error,diameter_nm,diameter_error_nm,unseen
+zincblende,2.47,156,79,2.6,0.4,no
+zincblende,2.29,379,119,3.5,0.4,yes
+zincblende,2.17,644,187,4.1,0.4,yes
+zincblende,2.07,910,295,4.6,0.5,yes
+zincblende,1.99,1293,364,5.2,0.5,no

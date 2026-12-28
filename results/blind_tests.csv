@@ -1,0 +1,25 @@
+set,dots,test,number,answer
+norris,unseen,B1,0.3703,pass
+norris,unseen,B2,0.1287,pass
+norris,unseen,B3,-0.0558,pass
+norris,unseen,B4,-0.1641,fail
+norris,all five,B1,0.2898,pass
+norris,all five,B2,0.1471,pass
+norris,all five,B3,-0.0658,pass
+norris,all five,B4,0.1414,fail
+laheld,unseen,B1,0.2709,pass
+laheld,unseen,B2,0.1526,pass
+laheld,unseen,B3,-0.0280,pass
+laheld,unseen,B4,-0.1771,fail
+laheld,all five,B1,0.2120,pass
+laheld,all five,B2,0.1866,pass
+laheld,all five,B3,-0.0272,pass
+laheld,all five,B4,0.0994,fail
+version2,unseen,B1,0.2709,pass
+version2,unseen,B2,0.1828,pass
+version2,unseen,B3,0.0179,pass
+version2,unseen,B4,-0.1462,fail
+version2,all five,B1,0.2120,pass
+version2,all five,B2,0.2282,pass
+version2,all five,B3,0.0004,pass
+version2,all five,B4,0.1648,fail

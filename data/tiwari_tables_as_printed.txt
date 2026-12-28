@@ -1,0 +1,14 @@
+# Tiwari and Fedin, Nanomaterials 16, 895 (2026), Tables 1 and 2.
+# Copied by machine from the article page on 2026-12-25, not typed.
+# Energy | mass peak (Da) | composition | size from mass | size in microscope
+wurtzite
+2.27 eV | 87,940 ± 13,036 | (CdSe)392±69[Cd(C17H33CO2)2]19 | 3.4 ± 0.2 nm | 3.1 ± 0.5 nm
+2.22 eV | 117,388 ± 29,689 | (CdSe)515±157[Cd(C17H33CO2)2]28 | 3.8 ± 0.4 nm | 3.5 ± 0.7 nm
+2.09 eV | 233,476 ± 37,748 | (CdSe)1178±197[Cd(C17H33CO2)2]12 | 5.0 ± 0.3 nm | 4.2 ± 0.7 nm
+2.04 eV | 268,528 ± 57,806 | (CdSe)1297±303[Cd(C17H33CO2)2]30 | 5.1 ± 0.4 nm | 4.5 ± 0.6 nm
+zincblende
+2.41 eV | 53,133 ± 8703 | (CdSe)179±48[Cd(C17H33CO2)2]28 | 2.7 ± 0.2 nm |
+2.26 eV | 87,614 ± 16,879 | (CdSe)355±90[Cd(C17H33CO2)2]29 | 3.4 ± 0.3 nm | 3.1 ± 0.7 nm
+2.24 eV | 107,882 ± 32,714 | (CdSe)415±175[Cd(C17H33CO2)2]42 | 3.6 ± 0.5 nm | 3.3 ± 0.6 nm
+2.21 eV | 124,128 ± 43,029 | (CdSe)507±229[Cd(C17H33CO2)2]40 | 3.8 ± 0.6 nm | 3.5 ± 0.8 nm
+2.10 eV | 156,340 ± 47,212 | (CdSe)732±248[Cd(C17H33CO2)2]24 | 4.3 ± 0.5 nm | 4.1 ± 0.5 nm

@@ -1,0 +1,14 @@
+key,value,low,high,unit,label,source,fallback
+electron_mass,0.13,0.11,0.13,m0,S,"0.13: Lin et al. (2015) p. 7495, quoting Wheeler and Dimmock (1962). 0.11: Norris and Bawendi (1996) p. 16342, quoting Ekimov et al. (1993)",Use the whole range
+hole_mass,0.53,0.45,0.63,m0,C,"0.53: our derivation in docs/hole.md, 0.526 before rounding. Low end: 0.457 by the same derivation from the constants of Fu, Wang and Zunger (1998) Table I p. 9976. 0.63: no confirmed source",Call 0.63 a what-if value
+permittivity_static,9.7,9.7,9.7,1,S,Wang and Zunger (1996) p. 9581,Report static and optical results side by side
+permittivity_optical,6.2,6.2,6.2,1,S,Wang and Zunger (1996) p. 9580,Report static and optical results side by side
+gap_wurtzite,1.74,1.74,1.76,eV,S,1.74: arXiv cond-mat/0409221. 1.76: Kumar et al. (2026) p. 10,Keep 1.74 and test 1.76
+gap_zincblende,1.74,1.66,1.74,eV,I,No source yet. 1.66 is a reviewer's recollection,Use 1.74 as a stated assumption and 1.66 as a what-if value
+wall_height,2.63,0.6,8.9,eV,I,"2.63: half of (7 - 1.74), our assumption. 0.6: Laheld and Einevoll (1997), read automatically. 8.9: Norris and Bawendi (1996) p. 16342, a fitted value",Show a map and never one answer
+outside_mass,1.0,0.13,1.0,m0,I,"1: Norris and Bawendi (1996) p. 16342, their assumption. 0.13 (same as inside): Laheld and Einevoll (1997), read automatically",Show a map and never one answer
+outside_permittivity,2.0,1.0,2.5,1,I,No source yet. 1 is the vacuum case of Brus (1984) Table II p. 4405,Show a range and call it an assumption
+gamma1,2.04,2.04,2.04,1,R,"Norris and Bawendi (1996) p. 16342, their best fit","Keep, and cover the uncertainty with the hole_mass range"
+gamma,0.58,0.58,0.58,1,R,"Norris and Bawendi (1996) p. 16342, their best fit","Keep, and cover the uncertainty with the hole_mass range"
+coupling,17.5,17.5,17.5,eV,R,"Norris and Bawendi (1996) p. 16342, their Ep",Used only in milestone 5
+split_off,0.42,0.42,0.42,eV,R,"Norris and Bawendi (1996) p. 16342, quoted there from a handbook",Used only to check what the simple hole leaves out

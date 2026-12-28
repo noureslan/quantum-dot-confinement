@@ -1,0 +1,15 @@
+id,origin,file,old,new,what
+1,Opus 1,qdot/electrostatics.py,return radius * total,return 0.896 * radius * total,Attraction factor 1.6 instead of 1.786
+2,Opus 2,data/constants.csv,"outside_mass,1.0","outside_mass,0.5",Wrong mass outside the dot
+3,Opus 3,data/constants.csv,"hole_mass,0.53","hole_mass,0.45",Wrong hole mass
+4,Opus 4,data/constants.csv,"permittivity_static,9.7","permittivity_static,6.2",Wrong permittivity
+5,Opus 5,data/constants.csv,"wall_height,2.63","wall_height,3.68",Wall height from 0.7 instead of half of the gap difference
+6,Opus 6,qdot/levels.py,mass * (1 + energy / gap),mass * (1 + 2 * energy / gap),Electron mass grows twice as fast
+7,Opus 7,qdot/model.py,"hole = hard_wall_level(radius, settings.hole_mass)","hole = finite_wall_level(radius, settings.hole_mass, settings.wall_height, settings.outside_mass)",Hole gets the wrong kind of wall
+8,Opus 9,data/measurements.csv,"wurtzite,2.09","wurtzite,2.19",Wrong measured energy
+9,Opus 10,data/measurements.csv,"5.0,0.3","4.0,0.3",Wrong measured size
+10,Opus 11,data/constants.csv,"gap_wurtzite,1.74","gap_wurtzite,1.76",Wrong band gap
+11,Opus 12,data/constants.csv,"electron_mass,0.13","electron_mass,0.11",Wrong electron mass
+12,Step 2 audit,qdot/levels.py,np.sin(x) * (1 + y) / outside_mass,np.sin(x) * (1 + y) / law(energy),Matching rule without the change of mass
+13,GPT finding 7,qdot/model.py,radius = diameter / 2,radius = diameter,Diameter used as radius
+14,GPT finding 8,qdot/levels.py,"        raise NoBoundState(f""radius {radius} nm, wall {wall} eV, state {state}"")","        return Level(wall, radius, *wave_numbers(wall))",Missing level replaced by the wall height

@@ -1,0 +1,7 @@
+id,origin,file,old,new,what
+1,Milestone 5,qdot/breaks.py,"(dots[""structure""] == ""zincblende"")","(dots[""structure""] == ""wurtzite"")",The other gap goes to the wrong crystal type
+2,Milestone 5,qdot/compare.py,"if name in models else hard_wall_level(radius, hole_mass))","if finite else hard_wall_level(radius, hole_mass))",The soft hole ignores the list of models
+3,Milestone 5,qdot/electrostatics.py,return 1 - outside * np.exp,return 1 + outside * np.exp,Wrong charge outside the dot
+4,Milestone 5,qdot/breaks.py,"return kane_mass(mass, gap, spin_orbit, coupling)","return kane_mass(mass, gap, coupling, spin_orbit)",Two constants of the fuller rule swapped
+5,Milestone 5,data/blind_measurements.csv,"379,119,3.5","379,119,3.9",A blind size misread
+6,Milestone 5,results/blind_predictions.csv,"norris,3.5000,","norris,3.5001,",A prediction changed after opening the table

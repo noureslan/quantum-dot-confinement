@@ -1,0 +1,7 @@
+id,origin,file,old,new,what
+1,Milestone 4,qdot/compare.py,"out[i, j, n] = mass_only[n] - level.energy","out[i, j, n] = level.energy - mass_only[n]",The two repairs are swapped in question 1
+2,Milestone 4,qdot/compare.py,if (difference >= tie).all():,if (difference >= tie).any():,Walls win if only one dot says so
+3,Milestone 4,qdot/compare.py,return total - factor * COULOMB / (permittivity * radii) + extra,return total - factor * COULOMB / (permittivity * radii),Polarization forgotten in the full run
+4,Milestone 4,qdot/compare.py,if average[order[1]] - average[order[0]] < tie:,if False:,No ties between models
+5,Milestone 4,qdot/compare.py,"(dots[ms] + shift, dots[energy])","(dots[ms] - shift, dots[energy])",The size shift is tried in one direction only
+6,Milestone 4,qdot/compare.py,else base - hard * scale),else base - factor * scale),The common run no longer uses the same attraction for all

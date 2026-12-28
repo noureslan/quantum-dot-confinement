@@ -1,0 +1,19 @@
+case,set,smallest,largest,verdict
+reference,norris,0.0910,0.2876,wall
+reference,laheld,0.1039,0.4528,wall
+reference,version2,0.1415,0.4808,wall
+fuller mass rule,norris,0.0922,0.2893,wall
+fuller mass rule,laheld,0.0933,0.3822,wall
+fuller mass rule,version2,0.1310,0.4102,wall
+"soft hole wall, models with a finite wall",norris,0.0910,0.2876,wall
+"soft hole wall, models with a finite wall",laheld,0.1039,0.4528,wall
+"soft hole wall, models with a finite wall",version2,0.1415,0.4808,wall
+"soft hole wall, every model",norris,0.0910,0.2876,wall
+"soft hole wall, every model",laheld,0.1039,0.4528,wall
+"soft hole wall, every model",version2,0.1415,0.4808,wall
+zincblende gap 1.66 eV,norris,0.0910,0.2724,wall
+zincblende gap 1.66 eV,laheld,0.1039,0.4400,wall
+zincblende gap 1.66 eV,version2,0.1415,0.4681,wall
+"fuller rule, soft hole and 1.66 eV",norris,0.0922,0.2507,wall
+"fuller rule, soft hole and 1.66 eV",laheld,0.0933,0.3487,wall
+"fuller rule, soft hole and 1.66 eV",version2,0.1310,0.3767,wall

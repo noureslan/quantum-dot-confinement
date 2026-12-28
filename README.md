@@ -1,48 +1,85 @@
-# Why does the particle-in-a-box model fail for small quantum dots?
+# Why does the particle-in-a-box model fail for small quantum dots? (version 3)
 
-The simplest model of a quantum dot, the Brus model, predicts absorption energies that are far too high for small dots. This project tests two possible reasons in CdSe: real walls are not infinitely high, and the electron's effective mass is not constant.
+This version starts again from sources. Milestones 1 (clean base), 2 (the hole), 3 (published results), 4 (the fair comparison) and 5 (trying to break it) are done. The outside check of milestone 6 passed too: separate code gives the same main tables. Three conclusions of milestone 4 survived and three did not.
 
-![Energy against diameter](figures/energy_vs_diameter.png)
-
-## Result
-
-| Model | Mean error against 9 measured dots (eV) | Within 0.1 eV of the Yu 2003 curve from |
-| --- | --- | --- |
-| 1. Brus (infinite walls) | 0.48 | 5.9 nm |
-| 2. Varying mass only | 0.25 | 5.2 nm |
-| 3. Finite walls only | 0.08 | 2.0 nm (smallest size tested) |
-| 4. Both | 0.10 | 2.0 nm (smallest size tested) |
-
-- With the chosen constants, finite walls remove most of the error. Once they are included, the varying mass changes the energy by about 0.05 eV at most.
-- **This agreement is not proof.** It depends on the mass assumed outside the dot. With an outside mass of 0.5 instead of 1, the error at 2 nm grows from 0.01 to 0.31 eV.
-- **It also depends on the hole mass.** With 0.9 instead of 0.45, the finite-wall error on the measured dots doubles to 0.16 eV, and the varying-mass model does slightly better (0.13 eV).
-- The measured sizes matter too. With the electron microscope (TEM) sizes of the same dots, the finite-wall error is 0.03 eV (8 dots).
-- With the same choices, CdTe is within 0.1 eV only from 3.9 nm, so the model does not carry over fully.
-
-The full discussion is in the [report](docs/report.md).
+- **The model, with a source for every line:** [docs/model.md](docs/model.md)
+- **Why the hole gets a mass of 0.53, step by step:** [docs/hole.md](docs/hole.md)
+- **Published results we reproduce, and the outside check:** [docs/published.md](docs/published.md)
+- **The fair comparison, with its rules and results:** [docs/comparison.md](docs/comparison.md)
+- **What survived, and the blind test:** [docs/breaks.md](docs/breaks.md)
+- **Every constant, with its range, source and fallback:** [data/constants.csv](data/constants.csv)
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
-pytest
-python analysis.py
+python -m pytest
+python -m qdot
+python -m qdot.compare   # writes results/
+python -m qdot.breaks    # milestone 5
+python -m qdot.blind     # milestone 5, blind test
+python tests/errors/plant.py tests/errors/known.csv   # also independent.csv, hole.csv, published.csv, comparison.csv and breaks.csv
 ```
 
-`analysis.py` recreates every figure and table in a few seconds.
+The last line plants known mistakes in copies of the project and checks that the tests notice them.
 
 ## Files
 
-| File | Contents |
+| Path | Contents |
 | --- | --- |
-| `solver.py` | Infinite and finite spherical wells, solved numerically and checked against exact results |
-| `models.py` | The four models and the material constants |
-| `reference.py` | Published sizing curves and measured data |
-| `analysis.py` | Figures and error tables |
-| `tests/` | Checks of the solver, models and data |
-| `data/` | Measurements and [sources](data/SOURCES.md) |
-| `docs/` | [Report](docs/report.md) and [derivation](docs/derivation.md) |
+| `qdot/levels.py` | Lowest level for a hard wall and a finite wall, and the "no bound state" case |
+| `qdot/electrostatics.py` | Attraction and polarization |
+| `qdot/hole.py` | Lowest level of the blended hole |
+| `qdot/model.py` | The four models and their errors |
+| `qdot/compare.py` | Milestone 4: maps, best model, trend and size errors |
+| `qdot/breaks.py`, `qdot/blind.py` | Milestone 5: changed models and the blind test |
+| `qdot/inputs.py` | Loads the data files |
+| `data/` | Constants, published parameter sets and nine measured batches |
+| `tests/` | Tests, with a second solver that works in a different way |
+| `tests/errors/` | Lists of planted mistakes |
+
+## Milestone 1 result
+
+| Test | Pass line | Result |
+| --- | --- | --- |
+| Known mistakes caught | All | 14 of 14 |
+| New mistakes caught, planted by a separate Claude that had not seen the tests | At least 9 of 10 | 9 of 10 |
+| Constants without a source or a stated fallback | None | None |
+
+The missed mistake let positive and negative errors cancel in the printed table. A test for it was added afterwards, so the score stays 9 of 10.
+
+## Milestone 2 result
+
+| Test | Pass line | Result |
+| --- | --- | --- |
+| Our derivation against a direct solution in x, y and z | Within 1% | Same to five digits |
+| Equal hole masses | Give the simple case | Yes, both ways |
+
+## Milestone 4 result
+
+1. **Size of the effect:** the walls remove more energy in all three sets of constants (two from papers, one ours), by 0.09 to 0.48 eV. The answer flips if a high wall goes with a light mass outside.
+2. **Agreement:** the simple model never fits best. A single repair fits clearly best in only 4 of 4,914 combinations of constants. Using both fits clearly best in 56%. The rest are ties.
+3. **Trend:** every model changes too steeply with size, in every combination.
+
+## Milestone 5 result
+
+| Conclusion | Verdict |
+| --- | --- |
+| The finite wall removes more energy in all three sets | Survives |
+| The simple model is always too high | Survives |
+| The finite wall fits better than the growing mass in most combinations | Survives, only just when all changes are combined |
+| A single repair is never clearly best | Fails: rarely, but not never |
+| Both repairs are clearly best in most combinations | Fails if the zincblende gap is 1.66 eV |
+| No model follows the trend | Fails: three unseen dots do follow it |
+
+## Changed from version 2
+
+- The matching rule at the wall is solved directly. The matrix solver from version 2 is now the check.
+- Only the electron gets a finite wall. The hole keeps a hard wall.
+- The attraction can follow the leaking electron, and the polarization term is included.
+- An electron that is not held gives an error instead of a hidden gap in the results.
+- The sizing curves and CdTe are left out.
 
 ## Use of AI
 
-The code and the first draft of the text were written with an AI assistant (Claude). I am working through the derivations and the code myself.
+The code and text were written with an AI assistant (Claude). NR is working through the derivations and the code.

@@ -1,0 +1,14 @@
+id,origin,file,old,new,what
+1,Independent planter,qdot/electrostatics.py,"hyperu(1, 1, 2 * electron.q * radius)","hyperu(1, 1, electron.q * radius)","The leaking tail in the attraction integral decays like the wave, exp(-q r), instead of like its square, exp(-2 q r)."
+2,Independent planter,qdot/levels.py,    if bottom >= wall or mismatch(top) <= 0:,    if wave_numbers(top)[0] * radius <= np.pi / 2 or bottom >= wall or mismatch(top) <= 0:,"The textbook equal-mass condition k R > pi/2 is demanded for a bound state, so weakly held electrons with a heavier outside mass are wrongly reported as not bound."
+3,Independent planter,qdot/levels.py,"    return Level(energy, radius, *wave_numbers(energy))","    k, q = np.sqrt(energy * mass / KINETIC), wave_numbers(energy)[1]
+    return Level(energy, radius, k, q)","The finite-wall level keeps the right energy but stores the inside wave number of the constant mass, so the wave shape is wrong when the mass varies."
+4,Independent planter,qdot/levels.py,"        # E (1 + E / gap) = energy, positive root
+        energy = gap * (np.sqrt(1 + 4 * energy / gap) - 1) / 2","        # heavier mass m (1 + E / gap) lowers the level
+        energy = energy / (1 + energy / gap)",The varying mass of the hard-wall level is evaluated once at the constant-mass energy instead of solving for the level itself.
+5,Independent planter,qdot/electrostatics.py,(ratio * n + n + 1),(ratio * (n + 1) + n),The factors n and n + 1 are swapped between the two media in the denominator of alpha_n in the polarization term.
+6,Independent planter,qdot/model.py,"hole = hard_wall_level(radius, settings.hole_mass)","hole = hard_wall_level(radius, settings.hole_mass, gap)","The varying-mass rule is also applied to the hole, although it is meant for the electron only."
+7,Independent planter,qdot/model.py,"return np.abs(values).mean(), values.mean()","return np.abs(values.mean()), values.mean()","The printed average error is the size of the average signed error, so positive and negative errors cancel."
+8,Independent planter,qdot/inputs.py,"pd.read_csv(DATA / ""measurements.csv"")","pd.read_csv(DATA / ""measurements.csv"").dropna(ignore_index=True)","Rows with any missing value are dropped, so the smallest dot, which only lacks a microscope size, silently disappears."
+9,Independent planter,data/scenarios.csv,"laheld,0.13,0.13,0.6","laheld,0.13,1.0,0.6",The Laheld parameter set gets the free-electron mass outside the dot instead of the 0.13 its source uses.
+10,Independent planter,data/measurements.csv,"3.4,0.3,3.1,0.7,yes","3.4,0.3,3.1,0.7,no","The zincblende batch at 2.26 eV loses its double-peak flag, so it is treated as a clean single-peak batch."
