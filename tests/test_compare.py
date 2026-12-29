@@ -1,4 +1,4 @@
-"""Milestone 4: the fast comparison must equal the plain model, and follow its rules."""
+"""The fast comparison must equal the plain model, and follow its rules."""
 
 import numpy as np
 import pandas as pd

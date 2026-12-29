@@ -21,7 +21,7 @@ def test_bulk_masses_printed_by_norris_and_bawendi():
 
 @pytest.mark.parametrize("g1, g", [(G1, G), (1.66, 0.41), (2.1, 0.55), (2.52, 0.83), (3.0, 1.2), (2.0, 0.1)])
 def test_two_ways_agree(g1, g):
-    """The exit test of milestone 2 asks for 1%. The two ways do far better."""
+    """The pass line is 1%. The two ways do far better."""
     heavy, _ = bulk_masses(g1, g)
     derived = ground_state_phi(g1, g) ** 2 / heavy
     assert lowest_levels(g1, g, degree=6)[0] == pytest.approx(derived, rel=1e-3)

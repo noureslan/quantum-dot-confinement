@@ -1,4 +1,4 @@
-"""Milestone 3: published numbers, with the pass lines fixed in the plan."""
+"""Published numbers, with the pass lines fixed in the plan."""
 
 import numpy as np
 import pandas as pd

@@ -1,4 +1,4 @@
-"""Milestone 5: the changed models and the blind test."""
+"""The changed models and the blind test."""
 
 import hashlib
 

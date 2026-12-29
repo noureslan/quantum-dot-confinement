@@ -1,4 +1,4 @@
-"""Milestone 5: change the structure of the model and see which conclusions survive.
+"""Change the structure of the model and see which conclusions survive.
 
 Run python -m qdot.breaks. Rules and results are in docs/breaks.md.
 """
@@ -38,7 +38,7 @@ def variants(constants, dots):
 
 
 def judge(effects, table):
-    """Each conclusion of milestone 4: a number, and whether it survives.
+    """Each conclusion of the main comparison: a number, and whether it survives.
 
     effects: the verdict of question 1 for each parameter set.
     table: every combination, full electrostatics.

@@ -1,6 +1,6 @@
 """A second way to find the level, used only to check qdot/levels.py.
 
-The radial equation is written as a matrix on a grid, from version 2. It never
+The radial equation is written as a matrix on a grid. It never
 uses the matching rule. Its error is of order (grid step)^2.
 """
 

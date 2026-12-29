@@ -1,4 +1,4 @@
 name,electron_mass,outside_mass,wall_height,label,source
 norris,0.11,1.0,8.9,R,Norris and Bawendi (1996) p. 16342
 laheld,0.13,0.13,0.6,S,"Laheld and Einevoll (1997), read automatically"
-version2,0.13,1.0,2.63,I,Version 2 of this project
+own,0.13,1.0,2.63,I,My own set. The wall height is an assumption

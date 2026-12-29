@@ -1,4 +1,4 @@
-# Milestone 4: the fair comparison
+# The comparison of the four models
 
 Run `python -m qdot.compare` (about 20 seconds). It writes every table in `results/`.
 
@@ -20,7 +20,7 @@ Run `python -m qdot.compare` (about 20 seconds). It writes every table in `resul
 - The map of question 1 runs up to a wall of 60 eV, and the search for the flip up to 1,000 eV, only to find where the answer changes.
 - Separate size errors use the printed ± as the width of a bell curve, 2,000 draws. The printed ± is mostly a spread of sizes, so this overstates the error.
 
-A share such as "56% of the combinations" describes the grid. It is **not a probability**, because we do not know which constants are more likely.
+A share such as "56% of the combinations" describes the grid. It is **not a probability**, because it is not known which constants are more likely.
 
 ## Question 1: size of the effect
 
@@ -28,7 +28,7 @@ A share such as "56% of the combinations" describes the grid. It is **not a prob
 | --- | --- | --- |
 | Norris and Bawendi | 0.091 to 0.288 eV | Wall |
 | Laheld and Einevoll | 0.104 to 0.453 eV | Wall |
-| Version 2 | 0.142 to 0.481 eV | Wall |
+| My own set | 0.142 to 0.481 eV | Wall |
 
 A leaking electron is also attracted less, which gives back part of the energy. After that, the walls still remove more in all three sets, by at least 0.074 eV.
 
@@ -59,9 +59,9 @@ Nine dots, full electrostatics, all 4,914 combinations:
 
 The other 44% are ties. The four combinations where the varying mass wins have a wall of 0.6 or 0.75 eV, an outside mass of 0.77 or 1, a hole mass of 0.60 or 0.63 and a permittivity of 6.2.
 
-Without the 0.03 eV rule, the lowest average error goes to both repairs in 3,508 combinations, the wall in 1,384, the varying mass in 22 and the simple model in none. So the wall alone is never clearly best, but it is often the lowest by a small margin.
+Without the 0.03 eV rule, the lowest average error goes to both corrections in 3,508 combinations, the wall in 1,384, the varying mass in 22 and the simple model in none. So the wall alone is never clearly best, but it is often the lowest by a small margin.
 
-Comparing the two single repairs, the wall is closer to the measurements in 78% of the combinations, the varying mass in 8%, and 14% are ties. The varying mass is closer where a high wall goes with a light outside mass. In four of the 4,914 combinations it is closer because a very low wall removes too much.
+Comparing the two single corrections, the wall is closer to the measurements in 78% of the combinations, the varying mass in 8%, and 14% are ties. The varying mass is closer where a high wall goes with a light outside mass. In four of the 4,914 combinations it is closer because a very low wall removes too much.
 
 In the three sets, the errors of all models change with size. They are most positive for the smallest dot and lowest for the two largest.
 
@@ -103,7 +103,7 @@ Wurtzite and zincblende are listed separately in `results/q2_q3_summary.csv`, as
 
 ## Outside check 2
 
-A separate implementation repeated the main tables from `data/checks/outside_check_2_cases.md`. It was written without seeing this code or its results. All counts are identical. Average errors differ by at most 0.00005 eV, which is the rounding of our saved tables. The pass line was 0.001 eV. `tests/test_outside_check_2.py` compares them.
+A separate implementation repeated the main tables from `data/checks/outside_check_2_cases.md`. It was written without seeing this code or its results. All counts are identical. Average errors differ by at most 0.00005 eV, which is the rounding of the saved tables. The pass line was 0.001 eV. `tests/test_outside_check_2.py` compares them.
 
 ## Limits
 

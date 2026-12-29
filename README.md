@@ -7,6 +7,8 @@ This project tests two corrections, for the electron only, against 14 measured b
 - **Finite wall:** the electron can leak a little out of the dot.
 - **Growing mass:** the electron gets heavier as its energy rises.
 
+The full [report](docs/report.md) has the derivations, the discussion of each figure and the references.
+
 All 14 measurements come from [Tiwari and Fedin (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13415139/): nine from the main text and five from the supplement. The constants and their sources are in [data/constants.csv](data/constants.csv), and the references are in [docs/sources.md](docs/sources.md).
 
 ![Error of each model against dot size](figures/figure2_error.png)
@@ -50,8 +52,6 @@ The percentages count combinations of constants. They are not probabilities.
 
 ![How steeply the energy falls with size, measured and in the models](figures/figure3_trend.png)
 
-**Read more in the [report](docs/report.md)**, with the derivations, the discussion of each figure and the references.
-
 ## Limits
 
 - **The true cause is still open.** A model that fits better does not prove why the simple one fails.
@@ -75,7 +75,7 @@ pip install -r requirements.txt
 python -m pytest                  # all tests, a few minutes
 python -m qdot                    # the demo above
 python -m qdot.compare            # the main comparison, writes results/
-python -m qdot.breaks             # tries to break the conclusions
+python -m qdot.breaks             # tests how robust the conclusions are
 python -m qdot.blind              # the blind test
 python figures/make_figures.py    # draws the figures
 python tests/errors/plant.py tests/errors/known.csv   # plants known mistakes
@@ -92,23 +92,13 @@ python tests/errors/plant.py tests/errors/known.csv   # plants known mistakes
 | [docs/model.md](docs/model.md) | The equations, with a source for every line |
 | [docs/hole.md](docs/hole.md) | Why the hole gets a mass of 0.53, step by step |
 | [docs/comparison.md](docs/comparison.md) | The rules and results of the comparison |
-| [docs/breaks.md](docs/breaks.md) | Which conclusions survived the attempts to break them, and the blind test |
-| [docs/milestones.md](docs/milestones.md) | Every check and its pass line |
+| [docs/breaks.md](docs/breaks.md) | How robust the conclusions are, and the blind test |
+| [docs/checks.md](docs/checks.md) | Every check and its pass line |
 | [data/](data) | Constants with their sources, and the measured dots |
 | [qdot/](qdot) | The code |
 | [results/](results) | All calculated tables |
 | [figures/](figures) | The figures and the script that draws them |
 | [tests/](tests) | The tests, with a second solver that works in a different way |
-
-## Changed from version 2
-
-- The matching rule at the wall is solved directly. The matrix solver from version 2 is now the check.
-- Only the electron gets a finite wall. The hole keeps a hard wall.
-- The attraction can follow the leaking electron, and the polarization term is included.
-- An electron that is not held gives an error instead of a hidden gap in the results.
-- The sizing curves and CdTe are left out.
-
-Version 2 is still in the [history of this repository](https://github.com/noureslan/quantum-dot-confinement/tree/4afbd63).
 
 ## Tools
 

@@ -1,4 +1,4 @@
-"""Milestone 5, blind test: predictions written before the measurements were opened.
+"""Blind test: predictions written before the measurements were opened.
 
 python -m qdot.blind writes results/blind_predictions.csv from the model alone, and then
 compares it with Table S2. The rules are in docs/blind_rules.md.
@@ -9,6 +9,8 @@ import pandas as pd
 
 from .compare import NAMES, POWER_LIMIT, RESULTS, TIE, electron_part, power, totals
 from .inputs import DATA, load_constants, load_scenarios
+
+SAVED_NAMES = {"own": "version2"}  # the saved predictions keep the name used when they were made
 
 
 def predict_sizes(diameters, constants, scenario):
@@ -62,7 +64,7 @@ def main():
     rows = []
     for name, scenario in load_scenarios().iterrows():
         for diameter, column in zip(diameters, predict_sizes(diameters, constants, scenario).T):
-            rows.append([name, diameter, *column])
+            rows.append([SAVED_NAMES.get(name, name), diameter, *column])
     pd.DataFrame(rows, columns=["set", "diameter_nm", *NAMES]).to_csv(
         RESULTS / "blind_predictions.csv", index=False, float_format="%.4f")
     compare_with_table(constants)

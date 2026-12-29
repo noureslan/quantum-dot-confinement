@@ -38,13 +38,13 @@ The sum is Eq. 12 of Brus (1984), p. 4405. [R]
 
 If the left side is not larger than the right side when E = V, the electron is not held. The code then stops with "no bound state" and gives no number.
 
-**Eq. 4, varying mass.** m(E) = m (1 + E/Eg), for the electron only. [I] It is a shorter form of Norris and Bawendi, Eq. 3. Up to 1.5 eV the two masses differ by at most 0.045 with our constants [C]. The fuller form is tested in milestone 5.
+**Eq. 4, varying mass.** m(E) = m (1 + E/Eg), for the electron only. [I] It is a shorter form of Norris and Bawendi, Eq. 3. Up to 1.5 eV the two masses differ by at most 0.045 with these constants [C]. The fuller form is tested in [breaks.md](breaks.md).
 
 **The hole** has a hard wall and one constant mass. That mass gives the energy of the lowest hole level. It does not describe the shape of the hole's wave. [C], derived and checked in [hole.md](hole.md).
 
 ## Attraction and polarization
 
-**Eq. 5.** A = f C / (ε R), where f is the average of R/|re − rh|. [R] Brus Eq. 12 prints f = 1.8. Our integral gives 1.786 [C], and Wang and Zunger (1996), Eq. 3, p. 9580, print 3.572 for the diameter, which is the same number [R].
+**Eq. 5.** A = f C / (ε R), where f is the average of R/|re − rh|. [R] Brus Eq. 12 prints f = 1.8. The integral gives 1.786 [C], and Wang and Zunger (1996), Eq. 3, p. 9580, print 3.572 for the diameter, which is the same number [R].
 
 **Eq. 6.** P = (C/R) Σ αn ⟨(r/R)²ⁿ⟩, with αn = (e − 1)(n + 1) / [ε (e n + n + 1)] and e = ε/εout. [R] Brus (1984), Eqs. 4 and 12. The average uses the hard-wall wave, as in Brus. For a leaking electron this is an approximation [I].
 
@@ -90,7 +90,9 @@ Sources and fallbacks are in the CSV file. Three numbers still have no source: t
 | --- | --- | --- | --- | --- |
 | norris | 0.11 | 1.0 | 8.9 | R |
 | laheld | 0.13 | 0.13 | 0.6 | S |
-| version2 | 0.13 | 1.0 | 2.63 | I |
+| own | 0.13 | 1.0 | 2.63 | I |
+
+`own` is the name of my own set in the code and the tables. Its wall height is an assumption.
 
 ## Measured dots
 

@@ -1,4 +1,4 @@
-"""Milestone 4: the fair comparison. Rules in docs/comparison.md.
+"""The comparison of the four models. Rules in docs/comparison.md.
 
 Run python -m qdot.compare to write the tables in results/.
 """
@@ -49,7 +49,7 @@ def make_grid(constants, electron_mass, refine=1):
 
 
 def mass_rule(electron_mass, gap, rule):
-    """Arguments (mass, gap) of the varying mass. rule(mass, gap) replaces Eq. 4 (milestone 5)."""
+    """Arguments (mass, gap) of the varying mass. rule(mass, gap) replaces Eq. 4 (breaks.py)."""
     return (electron_mass, gap) if rule is None else (rule(electron_mass, gap), None)
 
 
@@ -169,7 +169,7 @@ def boundary(diameters, electron_mass, gap, outside_mass, target, pick, lowest,
 
 
 def soft_hole_part(diameters, electron_mass, gap, wall, outside_mass, hole_mass, rule, models):
-    """Hole energy and attraction factor when the hole has the electron's wall (milestone 5).
+    """Hole energy and attraction factor when the hole has the electron's wall (breaks.py).
 
     Only the named models get the soft wall. Same shapes as electron_part.
     """
@@ -197,7 +197,7 @@ def scan(diameters, energies, electron_mass, gap, grid, outside_permittivity,
          rule=None, soft_hole=()):
     """Questions 2 and 3 on every combination: one row each.
 
-    rule and soft_hole change the model for milestone 5.
+    rule and soft_hole change the model for breaks.py.
     """
     diameters, energies = np.asarray(diameters), np.asarray(energies)
     radii = diameters / 2

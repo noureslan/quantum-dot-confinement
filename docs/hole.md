@@ -49,7 +49,7 @@ Removing c, with φ = k_h R:
 
 **j₀(φ) j₂(√β φ) + j₂(φ) j₀(√β φ) = 0**
 
-An automatic reading of Efros et al. (1996), Eq. 4, p. 4844, gives the same equation. [S] We derived it here, so nothing depends on that reading.
+An automatic reading of Efros et al. (1996), Eq. 4, p. 4844, gives the same equation. [S] It is derived here, so nothing depends on that reading.
 
 ## 5. The lowest root [C]
 
@@ -63,7 +63,7 @@ A simple particle of mass m has E = Kπ²/(mR²). Setting the two energies equal
 
 m = m_heavy (π/φ)² = 1.136 × (3.1416/4.616)² = **0.526**
 
-With the rounded values 1.14 and 0.28 the result is 0.534. The model uses 0.53, and either end changes our smallest dot by less than 0.003 eV.
+With the rounded values 1.14 and 0.28 the result is 0.534. The model uses 0.53, and either end changes the smallest dot by less than 0.003 eV.
 
 ## 7. The second way
 
@@ -79,20 +79,20 @@ The lowest level with the opposite symmetry is higher, at 21.77, so 18.75 is the
 
 ## 8. What the simple mass leaves out [C]
 
-| Left out | Effect on our dots |
+| Left out | Effect on the dots |
 | --- | --- |
 | The third hole band, 0.42 eV away | Lowers the level by 0.004 eV or less |
 | The real shape of the hole, 95% L = 0 and 5% L = 2, slightly closer to the centre | Strengthens the attraction, lowering the energy by 0.002 to 0.012 eV |
 
-Both are smaller than the 0.03 eV we count as a tie. A soft wall for the hole is not covered here. It is a separate test in milestone 5.
+Both are smaller than the 0.03 eV that counts as a tie. A soft wall for the hole is not covered here. It is a separate test in [breaks.md](breaks.md).
 
 ## 9. A check with other numbers
 
-[Fu, Wang and Zunger (1998)](https://www.colorado.edu/faculty/zunger-matter-by-design/sites/default/files/attached-files/334.pdf), Table I, p. 9976, calculate γ₁ = 2.52 and γ = 0.83 for zincblende CdSe from the solid, without fitting any dot. [R] Our steps then give a mass of **0.457** [C]. So the range has a sourced lower end that does not depend on Norris and Bawendi.
+[Fu, Wang and Zunger (1998)](https://www.colorado.edu/faculty/zunger-matter-by-design/sites/default/files/attached-files/334.pdf), Table I, p. 9976, calculate γ₁ = 2.52 and γ = 0.83 for zincblende CdSe from the solid, without fitting any dot. [R] The same steps then give a mass of **0.457** [C]. So the range has a sourced lower end that does not depend on Norris and Bawendi.
 
-Their Table II, same page, also shows what the old 0.45 is: the measured mass of the top hole band for motion across the crystal axis, 0.45 ± 0.09. Along the axis it is above 1. [S, they quote it] So 0.45 describes one direction in the solid, and it is close to our result partly by luck.
+Their Table II, same page, also shows what the old 0.45 is: the measured mass of the top hole band for motion across the crystal axis, 0.45 ± 0.09. Along the axis it is above 1. [S, they quote it] So 0.45 describes one direction in the solid, and it is close to this result partly by luck.
 
 ## Limits
 
 - The derivation is exact, but it cannot be better than γ₁ and γ. The main pair comes from a fit to measured dots.
-- The upper end of the range, 0.63, still has no source. It follows from 1.66 and 0.41, a pair we have not traced.
+- The upper end of the range, 0.63, still has no source. It follows from 1.66 and 0.41, a pair I have not traced.

@@ -50,7 +50,7 @@ def effect():
     axis.text(0.45, 2.6, "Finite wall removes more,\nall nine batches")
     axis.text(0.16, 75, "Growing mass removes more,\nall nine batches")
     axis.text(0.50, 21, "Depends on the batch, or a tie")
-    labels = {"norris": "Norris and Bawendi*", "laheld": "Laheld and Einevoll", "version2": "My own set"}
+    labels = {"norris": "Norris and Bawendi*", "laheld": "Laheld and Einevoll", "own": "My own set"}
     for name, row in load_scenarios().iterrows():
         axis.plot(row["outside_mass"], row["wall_height"], "o", color=INK, markersize=8,
                   markeredgecolor="white", clip_on=False, zorder=3)
@@ -127,7 +127,7 @@ def trend():
 
 def wave():
     """The electron wave in a 3 nm dot, my own set of constants."""
-    row, radius = load_scenarios().loc["version2"], 1.5
+    row, radius = load_scenarios().loc["own"], 1.5
     r = np.linspace(1e-6, 3, 601)
     inside = r <= radius
     hard = hard_wall_level(radius, row["electron_mass"])

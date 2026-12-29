@@ -15,11 +15,11 @@ laheld,all five,B1,0.2120,pass
 laheld,all five,B2,0.1866,pass
 laheld,all five,B3,-0.0272,pass
 laheld,all five,B4,0.0994,fail
-version2,unseen,B1,0.2709,pass
-version2,unseen,B2,0.1828,pass
-version2,unseen,B3,0.0179,pass
-version2,unseen,B4,-0.1462,fail
-version2,all five,B1,0.2120,pass
-version2,all five,B2,0.2282,pass
-version2,all five,B3,0.0004,pass
-version2,all five,B4,0.1648,fail
+own,unseen,B1,0.2709,pass
+own,unseen,B2,0.1828,pass
+own,unseen,B3,0.0179,pass
+own,unseen,B4,-0.1462,fail
+own,all five,B1,0.2120,pass
+own,all five,B2,0.2282,pass
+own,all five,B3,0.0004,pass
+own,all five,B4,0.1648,fail

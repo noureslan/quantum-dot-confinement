@@ -40,7 +40,7 @@ def attraction_factor(electron, hole):
     """Average of R / |r_e - r_h|. It is 1.786 when both walls are hard.
 
     For round clouds the average of 1 / |r_e - r_h| is that of 1 / max(r_e, r_h).
-    A hole that leaks out is used only in milestone 5.
+    A hole that leaks out is used only in breaks.py.
     """
     radius = electron.radius
 

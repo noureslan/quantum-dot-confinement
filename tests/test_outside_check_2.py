@@ -13,7 +13,7 @@ from qdot.inputs import DATA
 from qdot.levels import finite_wall_level, hard_wall_level, kane_mass
 
 THEIRS = json.loads((DATA / "checks" / "outside_check_2.json").read_text())
-SETS = {"N": "norris", "L": "laheld", "T": "version2"}
+SETS = {"N": "norris", "L": "laheld", "T": "own"}
 LIMIT = 1e-3
 
 

@@ -1,5 +1,5 @@
 id,origin,file,old,new,what
-1,Milestone 3,qdot/levels.py,(2 / (gap + energy) + 1 / (gap + energy + spin_orbit)),(1 / (gap + energy) + 2 / (gap + energy + spin_orbit)),Weights of the two hole bands swapped in the full mass law
-2,Milestone 3,qdot/levels.py,"bottom = hard_wall_level(radius, mass, gap, state - 1).energy",pass,Higher states search from the bottom of the well
-3,Milestone 3,data/published/norris_fig6.csv,"1.80,2.419","1.80,2.449",One point of the figure misread
-4,Milestone 3,tests/published.py,WALL = 8.9 ,WALL = 6.9 ,Wrong wall in the rebuilt published model
+1,Published results,qdot/levels.py,(2 / (gap + energy) + 1 / (gap + energy + spin_orbit)),(1 / (gap + energy) + 2 / (gap + energy + spin_orbit)),Weights of the two hole bands swapped in the full mass law
+2,Published results,qdot/levels.py,"bottom = hard_wall_level(radius, mass, gap, state - 1).energy",pass,Higher states search from the bottom of the well
+3,Published results,data/published/norris_fig6.csv,"1.80,2.419","1.80,2.449",One point of the figure misread
+4,Published results,tests/published.py,WALL = 8.9 ,WALL = 6.9 ,Wrong wall in the rebuilt published model

@@ -46,7 +46,7 @@ def test_worked_example():
 
 
 @pytest.mark.parametrize("name, share, hard, soft", [
-    ("norris", 0.025, 1.52, 0.73), ("version2", 0.065, 1.29, 0.46), ("laheld", 0.46, 1.29, 0.51)])
+    ("norris", 0.025, 1.52, 0.73), ("own", 0.065, 1.29, 0.46), ("laheld", 0.46, 1.29, 0.51)])
 def test_electron_in_a_3_nm_dot(name, share, hard, soft):
     row = load_scenarios().loc[name]
     level = finite_wall_level(1.5, row["electron_mass"], row["wall_height"], row["outside_mass"])
