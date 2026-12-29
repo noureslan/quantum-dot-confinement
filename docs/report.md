@@ -2,7 +2,7 @@
 
 **The infinite-wall model overestimates the absorption energy of small CdSe quantum dots. A finite wall lowers the predicted energy more than an energy-dependent mass does, for the three sets of constants tested. The evidence does not prove that the wall is the cause.**
 
-NR · December 2026 · Draft
+NR · December 2026
 
 ## Introduction
 
